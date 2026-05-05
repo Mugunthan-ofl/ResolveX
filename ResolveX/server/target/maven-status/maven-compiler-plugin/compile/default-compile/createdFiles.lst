@@ -1,0 +1,14 @@
+com\resolvex\server\controller\ComplaintController.class
+com\resolvex\server\controller\UserController.class
+com\resolvex\server\model\Complaint.class
+com\resolvex\server\dto\LoginResponse.class
+com\resolvex\server\model\Comment.class
+com\resolvex\server\controller\AuthController.class
+com\resolvex\server\config\AuthInterceptor.class
+com\resolvex\server\dto\LoginRequest.class
+com\resolvex\server\repository\UserRepository.class
+com\resolvex\server\model\User.class
+com\resolvex\server\config\WebConfig.class
+com\resolvex\server\repository\ComplaintRepository.class
+com\resolvex\server\ServerApplication.class
+com\resolvex\server\repository\CommentRepository.class
